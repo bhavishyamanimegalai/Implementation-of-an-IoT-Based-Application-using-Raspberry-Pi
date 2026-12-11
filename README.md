@@ -25,9 +25,12 @@ To implement an IoT-based environmental monitoring application using Raspberry P
 
 # Circuit Diagram
 
+# Circuit Diagram
+
 ---
 
-**To upload Wokwi circuit diagram**
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fbea9584-e923-4263-9835-c9d511031fb7" />
+
 
 ---
 
@@ -137,7 +140,11 @@ The LED is used as a local status indicator. It turns ON when the measured tempe
 
 
 # Observation
+# Temperature is high:
+<img width="1469" height="722" alt="image" src="https://github.com/user-attachments/assets/9a1ec0b9-6306-4fd9-bb9d-ba9ecff4478c" />
 
+# Temperature is low:
+<img width="1478" height="726" alt="image" src="https://github.com/user-attachments/assets/578080a8-3865-4afa-b8a4-8965a261884f" />
 
 
 # Result
